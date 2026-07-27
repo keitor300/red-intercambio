@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Red Intercambio">
+  <rect width="128" height="128" rx="24" fill="#123f46"/>
+  <path d="M35 66c14-24 44-24 58 0" fill="none" stroke="#f7f7f2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M36 72h24l-9 10" fill="none" stroke="#7bc69a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 56H68l9-10" fill="none" stroke="#7bc69a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
