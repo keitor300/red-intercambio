@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { Button } from "@/components/ui/button";
 import { Badge, Card, Section } from "@/components/ui/card";
 import { CreditNotice } from "@/components/ui/notice";
+import { DataList, StatusItem } from "@/components/ui/product";
 import { getListingBySlug } from "@/lib/data";
 import { formatCI } from "@/lib/utils";
 
@@ -20,11 +21,26 @@ export default async function ListingDetailPage({ params }: { params: Promise<{ 
       <main>
         <Section className="grid gap-8 lg:grid-cols-[1fr_420px]">
           <div>
-            <div className="aspect-[16/10] rounded-lg border bg-[linear-gradient(135deg,#d8e9e1,#f8f4df)]" />
+            <div className="aspect-[16/10] rounded-[2rem] border border-[#e7ecfa] bg-[linear-gradient(135deg,#eaf1ff,#ffffff)] p-6 shadow-[0_18px_55px_rgba(34,50,100,0.08)]">
+              <div className="flex h-full items-end rounded-[1.5rem] bg-white/70 p-6">
+                <div>
+                  <Badge>{listing.category_name}</Badge>
+                  <p className="mt-3 text-2xl font-bold text-navy">{listing.title}</p>
+                </div>
+              </div>
+            </div>
             <div className="mt-8">
               <Badge>{listing.category_name}</Badge>
-              <h1 className="mt-4 text-4xl font-bold text-primary">{listing.title}</h1>
+              <h1 className="mt-4 text-4xl font-bold text-navy">{listing.title}</h1>
               <p className="mt-4 text-lg leading-8 text-muted">{listing.description}</p>
+              <Card className="mt-6 p-5">
+                <h2 className="text-xl font-bold text-navy">Por que intercambiar aca</h2>
+                <ul className="mt-4 grid gap-2">
+                  <StatusItem>Operacion registrada con trazabilidad de creditos.</StatusItem>
+                  <StatusItem>Vendedor con reputacion visible dentro de la comunidad.</StatusItem>
+                  <StatusItem>Canales de reclamo y moderacion disponibles.</StatusItem>
+                </ul>
+              </Card>
             </div>
           </div>
           <aside className="space-y-4">
@@ -49,6 +65,11 @@ export default async function ListingDetailPage({ params }: { params: Promise<{ 
               <label className="grid gap-1 text-sm font-medium">Denunciar publicacion<textarea name="description" minLength={10} rows={3} className="rounded-md border px-3 py-2" /></label>
               <Button variant="ghost" className="mt-3">Enviar denuncia</Button>
             </form>
+            <DataList title="Datos de confianza" items={[
+              { title: "Stock disponible", meta: `${listing.stock} unidades`, value: String(listing.stock) },
+              { title: "Modalidad", meta: listing.modality, value: "Activa" },
+              { title: "Ubicacion", meta: `${listing.city}, ${listing.province}`, value: "Local" },
+            ]} />
           </aside>
         </Section>
       </main>

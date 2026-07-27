@@ -10,10 +10,10 @@ export default function RecoverPage() {
     <>
       <SiteHeader />
       <Section className="max-w-xl">
-        <Card className="p-6">
-          <h1 className="text-3xl font-bold text-primary">Recuperar contrasena</h1>
+        <Card className="p-8">
+          <h1 className="text-3xl font-bold text-navy">Recuperar contrasena</h1>
           <form action={resetPasswordAction} className="mt-6 grid gap-4">
-            <label className="grid gap-1 text-sm font-medium">Correo<input required type="email" name="email" className="rounded-md border px-3 py-2" /></label>
+            <label className="grid gap-2 text-sm font-bold text-navy">Correo<input required type="email" name="email" className="rounded-2xl border border-[#dfe7fb] bg-[#fbfcff] px-4 py-3" /></label>
             <Button>Enviar enlace</Button>
           </form>
         </Card>

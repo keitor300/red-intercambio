@@ -11,8 +11,8 @@ export default function LoginPage() {
     <>
       <SiteHeader />
       <Section className="max-w-xl">
-        <Card className="p-6">
-          <h1 className="text-3xl font-bold text-primary">Iniciar sesion</h1>
+        <Card className="p-8">
+          <h1 className="text-3xl font-bold text-navy">Iniciar sesion</h1>
           <p className="mt-2 text-muted">Accede a tu perfil, billetera y operaciones.</p>
           <div className="mt-6"><LoginForm action={loginAction} /></div>
           <Link href="/recuperar" className="mt-4 block text-sm font-medium text-primary">Recuperar contrasena</Link>

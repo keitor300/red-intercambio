@@ -11,8 +11,8 @@ export default function RegisterPage() {
     <>
       <SiteHeader />
       <Section className="max-w-2xl">
-        <Card className="p-6">
-          <h1 className="text-3xl font-bold text-primary">Crear cuenta</h1>
+        <Card className="p-8">
+          <h1 className="text-3xl font-bold text-navy">Crear cuenta</h1>
           <p className="mt-2 text-muted">Completa tus datos iniciales para participar en la comunidad.</p>
           <CreditNotice className="mt-5" />
           <div className="mt-6"><RegisterForm action={signUpAction} /></div>

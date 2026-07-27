@@ -5,9 +5,9 @@ export const appConfig = {
   tagline: "Lo que sabes hacer tambien tiene valor.",
   appUrl: process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000",
   colors: {
-    primary: "#123f46",
-    positive: "#3f8f6b",
-    background: "#f7f7f2",
+    primary: "#4E7BFF",
+    positive: "#35B67A",
+    background: "#F6F8FF",
   },
 } as const;
 
